@@ -1,0 +1,6 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/1080p60/partial_movie_files/RecurringDecimalAnalysis/2257293077_14904985_223132457.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/1080p60/partial_movie_files/RecurringDecimalAnalysis/2135761390_2741712576_684898898.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/1080p60/partial_movie_files/RecurringDecimalAnalysis/2135761390_1188877053_465845969.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/1080p60/partial_movie_files/RecurringDecimalAnalysis/2135761390_2149358228_4126461919.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/1080p60/partial_movie_files/RecurringDecimalAnalysis/2135761390_4247107814_3990462624.mp4'

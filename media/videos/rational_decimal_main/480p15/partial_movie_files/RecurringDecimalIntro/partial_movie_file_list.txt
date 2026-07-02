@@ -1,0 +1,9 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/480p15/partial_movie_files/RecurringDecimalIntro/1584795214_1514697683_223132457.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/480p15/partial_movie_files/RecurringDecimalIntro/4072820271_2682232044_3413298667.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/480p15/partial_movie_files/RecurringDecimalIntro/4072820271_476095964_994112512.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/480p15/partial_movie_files/RecurringDecimalIntro/4072820271_4071516364_2719687923.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/480p15/partial_movie_files/RecurringDecimalIntro/4072820271_3332342843_267491401.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/480p15/partial_movie_files/RecurringDecimalIntro/4072820271_4128751169_3714931109.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/480p15/partial_movie_files/RecurringDecimalIntro/4072820271_3717424059_3145383990.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/480p15/partial_movie_files/RecurringDecimalIntro/4072820271_4247107814_3631906921.mp4'

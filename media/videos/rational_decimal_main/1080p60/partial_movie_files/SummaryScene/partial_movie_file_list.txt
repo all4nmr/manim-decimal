@@ -1,0 +1,9 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/1080p60/partial_movie_files/SummaryScene/2257293077_3666667498_223132457.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/1080p60/partial_movie_files/SummaryScene/2135761390_3142460801_2545911816.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/1080p60/partial_movie_files/SummaryScene/2135761390_3042861358_1516282015.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/1080p60/partial_movie_files/SummaryScene/2135761390_2120394719_2242995178.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/1080p60/partial_movie_files/SummaryScene/2135761390_1977312568_982853706.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/1080p60/partial_movie_files/SummaryScene/2135761390_296693691_1774016342.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/1080p60/partial_movie_files/SummaryScene/2135761390_592876973_562094471.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/rational_decimal_main/1080p60/partial_movie_files/SummaryScene/2135761390_4166842112_1880040768.mp4'

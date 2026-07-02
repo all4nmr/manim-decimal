@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/part4_analysis/1080p60/partial_movie_files/TerminatingDecimal/2257293077_1070163833_223132457.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/part4_analysis/1080p60/partial_movie_files/TerminatingDecimal/2135761390_485748598_4194233776.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/part4_analysis/1080p60/partial_movie_files/TerminatingDecimal/2135761390_603335650_94491795.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/part4_analysis/1080p60/partial_movie_files/TerminatingDecimal/2135761390_923917437_17272527.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/part4_analysis/1080p60/partial_movie_files/TerminatingDecimal/2135761390_2895303415_2227523162.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/part4_analysis/1080p60/partial_movie_files/TerminatingDecimal/2135761390_1964481354_2752965518.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/part4_analysis/1080p60/partial_movie_files/TerminatingDecimal/2135761390_3145781638_2156971451.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/part4_analysis/1080p60/partial_movie_files/TerminatingDecimal/2135761390_3516145678_3202328818.mp4'
+file 'file:/Users/kwon/manim_fraction_decimal/media/videos/part4_analysis/1080p60/partial_movie_files/TerminatingDecimal/2135761390_4247107814_3204790511.mp4'
